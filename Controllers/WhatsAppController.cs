@@ -18,7 +18,7 @@ namespace WhatsAppDemo.Controllers
 
             if (msg == "hi")
             {
-                reply = "Welcome to SAP WhatsApp OS\n\n" +
+                reply = "Welcome to  WhatsApp Business OS\n\n" +
                         "1 - Today Sales\n" +
                         "2 - Outstanding\n" +
                         "3 - Stock";
